@@ -1,0 +1,33 @@
+{
+    // Python 解释器配置 - 使用 conda 环境
+    // 如果使用 base 环境: "D:\\condavenv\\python.exe"
+    // 如果使用特定环境（如 yolov8）: "D:\\condavenv\\envs\\yolov8\\python.exe"
+    // 或者留空，让 Cursor 自动检测
+    "python.defaultInterpreterPath": "",
+    "python.condaPath": "D:\\condavenv\\Scripts\\conda.exe",
+    // 自动激活 conda 环境
+    "python.terminal.activateEnvironment": true,
+    "python.terminal.activateEnvInCurrentTerminal": true,
+    // 代码运行配置 - 使用当前选择的 Python 解释器
+    // 注意：需要安装 Code Runner 扩展才能使用右键运行
+    "code-runner.executorMap": {
+        "python": "python -u"
+    },
+    "code-runner.runInTerminal": true,
+    "code-runner.clearPreviousOutput": true,
+    "code-runner.saveFileBeforeRun": true,
+    // 文件关联
+    "files.associations": {
+        "*.py": "python"
+    },
+    // 编辑器配置
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {
+        "source.organizeImports": "explicit"
+    },
+    // Python 格式化工具
+    "[python]": {
+        "editor.defaultFormatter": "ms-python.black-formatter",
+        "editor.formatOnSave": true
+    }
+}
